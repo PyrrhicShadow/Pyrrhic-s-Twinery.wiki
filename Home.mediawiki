@@ -1,18 +1,19 @@
 == CarboEmerald's Twinery Wiki ==
 
-Welcome to the CarboEmerald's Twinery wiki, a wiki for a collection of games made by CarboEmerald on [Twine](http://twinery.org), a free text-based HTML game maker. 
+Welcome to the CarboEmerald's Twinery wiki, a wiki for a collection of games made by CarboEmerald on [http://twinery.org Twine], a free text-based HTML game maker. Twine documentation can be found [https://twine2.neocities.org/#markup_link here], which may help you understand the limits of the game engine. 
 
 == Games on the repository: ==
-
 === Not Weird. Queer ===
+
 (a working title) 
 
 ''Not Weird. Queer'' is a game about navigating middle school as a transgender person. It's loosely autobiographical. This game is in active development. 
 
-* play the game ([https://carboemerald.github.io/CarboEmerald-s-Twinery/Not%20Weird.%20Queer.html])
+* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/Not%20Weird.%20Queer.html]
 
 === Chaotic Rooms ===
+
 ''Chaotic Rooms'' is a game for the novella of the same name. As of today, the development for this game is mostly paused, though updates are coming. 
 
-* play the game ([https://carboemerald.github.io/CarboEmerald-s-Twinery/Chaotic%20Rooms.html])
-* buy the book ([https://amazon.com/author/stopazwolf])
+* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/Chaotic%20Rooms.html]
+* buy the book: [https://amazon.com/author/stopazwolf] (Yes, I wrote it.)
