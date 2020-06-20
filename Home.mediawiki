@@ -9,11 +9,11 @@ Welcome to the CarboEmerald's Twinery wiki, a wiki for a collection of games mad
 
 ''Not Weird. Queer'' is a game about navigating middle school as a transgender person. It's loosely autobiographical. This game is in active development. 
 
-* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/Not%20Weird.%20Queer%200-0-003.html]
+* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/About-Not-Weird-Queer.html]
 
 === Chaotic Rooms ===
 
 ''Chaotic Rooms'' is a game for the novella of the same name. As of today, the development for this game is mostly paused, though updates are coming. 
 
-* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/Chaotic%20Rooms.html]
+* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/About-Chaotic-Rooms.html]
 * buy the book: [https://amazon.com/author/stopazwolf] (Yes, I wrote it.)
