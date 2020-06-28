@@ -17,3 +17,9 @@ Welcome to the CarboEmerald's Twinery wiki, a wiki for a collection of games mad
 
 * play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/About-Chaotic-Rooms.html]
 * buy the book: [https://amazon.com/author/stopazwolf] (Yes, I wrote it.)
+
+=== Perfect ===
+
+''Perfect''' is an interactive "hello world" poem about trappings of beauty and familiarity. As a poem, this project is mostly complete, though updates may come from time to time, whenever inspiration strikes.
+
+* play the game: [https://carboemerald.github.io/CarboEmerald-s-Twinery/About-Perfect.html]
